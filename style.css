@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* SECTION DETERGENT */
+.DET{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+/* Image principale */
+.DET img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* Autres images */
+.mighty{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Vidéos */
+.detaftereffects,
+.detfet{
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Vidéo plus petite */
+.videodet{
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Mode mobile */
+@media (max-width: 600px){
+    .DET img,
+    .mighty,
+    .detaftereffects,
+    .detfet,
+    .videodet{
+        max-width: 100%;
+    }
+}
+
+
